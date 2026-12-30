@@ -86,6 +86,10 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - Runner-up - PGR Poster Showcase.
+
     - year: 2025
       items:
         - Jennings Prize - Achieved a First Class or Distinction in University examinations as a Wolfson College Student.
@@ -94,7 +98,7 @@
       items:
         - "Dean's list - Top 5% of the UCL Faculty of Mathematical and Physical Sciences."
         - Winton Prize - Best overall academic achievement by a UCL 4th year MSci Theoretical Physics student.
-        - "Gibraltar Discretionary Scholarship - Awarded competitive government funding based on academic merit and alignment with Gibraltar’s strategic economic sectors. Full tuition coverage for MASt in Theoretical Physics at the University of Cambridge plus an £8,500 maintenance and travel stipend."
+        - "Gibraltar Discretionary Scholarship - Awarded competitive government funding based on academic merit and alignment with Gibraltar's strategic economic sectors. Full tuition coverage for MASt in Theoretical Physics at the University of Cambridge plus an \u00A38,500 maintenance and travel stipend."
 
  
 
